@@ -52,6 +52,9 @@ with open("OHUR.csv", "r", newline="") as csv_file:
         dates.append(date)
         unemployment_rates.append(rate)
 
+# Display information about the loaded data
+if not dates:
+    raise ValueError("No valid unemployment records were found.")
 
 print(f"Records successfully loaded: {len(dates)}")
 print(f"First date: {dates[0]}")
