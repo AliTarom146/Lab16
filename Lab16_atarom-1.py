@@ -56,3 +56,20 @@ with open("OHUR.csv", "r", newline="") as csv_file:
 print(f"Records successfully loaded: {len(dates)}")
 print(f"First date: {dates[0]}")
 print(f"Last date: {dates[-1]}")
+
+# Create a line graph of Ohio unemployment rates
+plt.figure(figsize=(12, 6))
+
+plt.plot(dates, unemployment_rates)
+
+plt.title("Ohio Unemployment (by Month): 1976 - 2022")
+plt.xlabel("Date")
+plt.ylabel("Unemp Rate")
+
+plt.grid(True)
+plt.tight_layout()
+
+# Save the graph as an image
+plt.savefig("ohio_unemployment.png")
+
+plt.show()
